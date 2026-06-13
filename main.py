@@ -1,4 +1,6 @@
 import time
+import os
+import pandas as pd
 from datetime import datetime
 
 from python_simulation.simulator import (
@@ -7,6 +9,26 @@ from python_simulation.simulator import (
     generate_humidity,
     classify_air_quality
 )
+
+CSV_FILE = "data/air_quality_logs.csv"
+
+
+def save_to_csv(record):
+
+    os.makedirs("data", exist_ok=True)
+
+    df = pd.DataFrame([record])
+
+    if not os.path.exists(CSV_FILE):
+        df.to_csv(CSV_FILE, index=False)
+
+    else:
+        df.to_csv(
+            CSV_FILE,
+            mode="a",
+            header=False,
+            index=False
+        )
 
 
 def display_reading():
@@ -19,6 +41,15 @@ def display_reading():
 
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
+    record = {
+        "Timestamp": timestamp,
+        "AQI": aqi,
+        "Temperature": temp,
+        "Humidity": humidity,
+        "Status": status,
+        "Alert": alert
+    }
+
     print("\n" + "=" * 50)
     print(f"Timestamp   : {timestamp}")
     print(f"AQI         : {aqi}")
@@ -28,14 +59,7 @@ def display_reading():
     print(f"Alert       : {alert}")
     print("=" * 50)
 
-    return {
-        "timestamp": timestamp,
-        "aqi": aqi,
-        "temperature": temp,
-        "humidity": humidity,
-        "status": status,
-        "alert": alert
-    }
+    save_to_csv(record)
 
 
 def main():

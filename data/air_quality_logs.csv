@@ -1,0 +1,20 @@
+Timestamp,AQI,Temperature,Humidity,Status,Alert
+2026-06-14 00:55:38,353,21.3,32.9,Hazardous,Emergency
+2026-06-14 00:55:41,286,22.0,31.7,Poor,Warning
+2026-06-14 00:55:44,332,33.0,59.5,Poor,Warning
+2026-06-14 00:55:47,206,25.6,87.2,Poor,Warning
+2026-06-14 00:55:50,123,36.6,33.0,Moderate,Monitor
+2026-06-14 00:55:53,483,20.8,52.5,Hazardous,Emergency
+2026-06-14 00:55:56,175,27.8,34.7,Moderate,Monitor
+2026-06-14 00:55:59,430,37.0,55.7,Hazardous,Emergency
+2026-06-14 00:56:02,384,28.0,30.4,Hazardous,Emergency
+2026-06-14 00:56:05,401,25.2,64.2,Hazardous,Emergency
+2026-06-14 00:56:08,441,31.1,88.3,Hazardous,Emergency
+2026-06-14 00:56:11,75,29.7,88.9,Good,Safe
+2026-06-14 00:56:27,384,25.2,63.6,Hazardous,Emergency
+2026-06-14 00:56:30,174,36.3,31.4,Moderate,Monitor
+2026-06-14 00:56:33,311,27.1,35.3,Poor,Warning
+2026-06-14 00:56:36,376,24.9,63.1,Hazardous,Emergency
+2026-06-14 00:56:39,284,36.3,72.5,Poor,Warning
+2026-06-14 00:56:42,374,26.2,71.8,Hazardous,Emergency
+2026-06-14 00:56:45,121,33.3,49.7,Moderate,Monitor
