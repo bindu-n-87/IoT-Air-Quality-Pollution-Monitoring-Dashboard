@@ -1,22 +1,42 @@
 Timestamp,AQI,Temperature,Humidity,Status,Alert,Risk,Color,Recommendation,LED_Status,Buzzer_Status,Notification
-2026-06-14 01:10:24,488,30.7,48.8,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
-2026-06-14 01:10:27,370,32.3,75.0,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
-2026-06-14 01:10:30,106,36.9,67.4,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
-2026-06-14 01:10:33,220,38.9,30.3,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
-2026-06-14 01:10:37,264,21.4,68.3,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
-2026-06-14 01:10:40,267,22.3,74.6,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
-2026-06-14 01:10:43,103,34.8,75.3,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
-2026-06-14 01:10:46,157,29.8,66.1,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
-2026-06-14 01:10:49,192,26.7,38.1,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
-2026-06-14 01:10:52,173,36.2,86.1,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
-2026-06-14 01:10:55,357,29.1,56.8,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
-2026-06-14 01:10:58,461,33.0,74.2,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
-2026-06-14 01:11:01,94,24.1,52.9,Good,Safe,Low,Green,Air quality is healthy.,GREEN,OFF,Air quality is normal.
-2026-06-14 01:11:04,392,28.0,42.2,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
-2026-06-14 01:11:07,217,21.8,78.3,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
-2026-06-14 01:11:10,269,27.8,46.3,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
-2026-06-14 01:11:13,199,33.9,76.7,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
-2026-06-14 01:11:16,434,29.1,73.3,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
-2026-06-14 01:11:19,71,36.8,37.6,Good,Safe,Low,Green,Air quality is healthy.,GREEN,OFF,Air quality is normal.
-2026-06-14 01:11:22,415,35.0,40.3,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
-2026-06-14 01:11:25,146,34.5,65.0,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
+2026-06-14 01:19:16,208,23.6,65.8,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:19:19,130,27.5,54.6,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
+2026-06-14 01:19:22,497,21.6,83.5,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:19:25,123,34.8,63.9,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
+2026-06-14 01:19:28,307,27.2,68.7,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:19:31,166,28.5,30.8,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
+2026-06-14 01:19:34,366,39.6,89.9,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:19:37,228,39.8,47.3,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:19:40,425,24.3,60.5,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:19:43,354,30.4,37.6,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:19:46,376,36.7,35.2,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:19:49,92,39.0,74.0,Good,Safe,Low,Green,Air quality is healthy.,GREEN,OFF,Air quality is normal.
+2026-06-14 01:19:52,385,24.1,43.6,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:19:55,399,30.3,30.4,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:19:58,194,24.8,48.6,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
+2026-06-14 01:20:01,94,23.7,86.3,Good,Safe,Low,Green,Air quality is healthy.,GREEN,OFF,Air quality is normal.
+2026-06-14 01:20:04,298,20.8,73.6,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:20:07,187,22.5,59.8,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
+2026-06-14 01:20:10,81,27.3,66.7,Good,Safe,Low,Green,Air quality is healthy.,GREEN,OFF,Air quality is normal.
+2026-06-14 01:20:13,182,29.1,48.8,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
+2026-06-14 01:20:16,252,30.4,36.6,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:20:19,339,23.8,62.2,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:20:22,333,26.1,40.0,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:20:25,205,32.2,62.0,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:20:28,333,27.3,63.1,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:20:31,272,28.4,66.9,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:20:34,379,29.8,45.4,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:20:37,276,38.1,64.8,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:20:40,336,33.5,82.4,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:20:43,378,23.2,60.4,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:20:46,130,29.0,81.7,Moderate,Monitor,Medium,Yellow,Sensitive individuals should limit exposure.,YELLOW,OFF,Monitor air quality.
+2026-06-14 01:20:49,472,24.5,69.6,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:20:52,331,28.2,42.8,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:20:55,252,33.6,84.6,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:20:58,398,27.2,30.1,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:21:01,270,21.9,80.7,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:21:04,366,37.3,39.5,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:21:07,60,32.7,71.2,Good,Safe,Low,Green,Air quality is healthy.,GREEN,OFF,Air quality is normal.
+2026-06-14 01:21:10,339,31.8,71.1,Poor,Warning,High,Orange,Reduce outdoor activities.,ORANGE,SHORT BEEP,Pollution warning detected.
+2026-06-14 01:21:13,454,29.5,56.2,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
+2026-06-14 01:21:16,379,39.6,89.5,Hazardous,Emergency,Critical,Red,Avoid outdoor exposure immediately.,RED,CONTINUOUS,EMERGENCY: Hazardous air quality detected!
