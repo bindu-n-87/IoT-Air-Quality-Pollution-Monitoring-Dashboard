@@ -25,16 +25,40 @@ def generate_humidity():
 def classify_air_quality(aqi):
 
     if aqi <= 100:
-        return "Good", "Safe"
+        return {
+            "status": "Good",
+            "alert": "Safe",
+            "color": "Green",
+            "risk": "Low",
+            "recommendation": "Air quality is healthy."
+        }
 
     elif aqi <= 200:
-        return "Moderate", "Monitor"
+        return {
+            "status": "Moderate",
+            "alert": "Monitor",
+            "color": "Yellow",
+            "risk": "Medium",
+            "recommendation": "Sensitive individuals should limit exposure."
+        }
 
     elif aqi <= 350:
-        return "Poor", "Warning"
+        return {
+            "status": "Poor",
+            "alert": "Warning",
+            "color": "Orange",
+            "risk": "High",
+            "recommendation": "Reduce outdoor activities."
+        }
 
     else:
-        return "Hazardous", "Emergency"
+        return {
+            "status": "Hazardous",
+            "alert": "Emergency",
+            "color": "Red",
+            "risk": "Critical",
+            "recommendation": "Avoid outdoor exposure immediately."
+        }
 
 
 if __name__ == "__main__":

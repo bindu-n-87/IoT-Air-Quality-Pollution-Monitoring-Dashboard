@@ -37,7 +37,7 @@ def display_reading():
     temp = generate_temperature()
     humidity = generate_humidity()
 
-    status, alert = classify_air_quality(aqi)
+    aqi_info = classify_air_quality(aqi)
 
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
@@ -46,18 +46,31 @@ def display_reading():
         "AQI": aqi,
         "Temperature": temp,
         "Humidity": humidity,
-        "Status": status,
-        "Alert": alert
+        "Status": aqi_info["status"],
+        "Alert": aqi_info["alert"],
+        "Risk": aqi_info["risk"],
+        "Color": aqi_info["color"],
+        "Recommendation": aqi_info["recommendation"]
     }
 
-    print("\n" + "=" * 50)
-    print(f"Timestamp   : {timestamp}")
-    print(f"AQI         : {aqi}")
-    print(f"Temperature : {temp} °C")
-    print(f"Humidity    : {humidity} %")
-    print(f"Status      : {status}")
-    print(f"Alert       : {alert}")
-    print("=" * 50)
+    print("\n" + "=" * 60)
+    
+    print(f"Timestamp      : {timestamp}")
+    print(f"AQI            : {aqi}")
+    print(f"Temperature    : {temp} °C")
+    print(f"Humidity       : {humidity} %")
+
+    print(f"Status         : {aqi_info['status']}")
+    print(f"Risk Level     : {aqi_info['risk']}")
+    print(f"Alert          : {aqi_info['alert']}")
+    print(f"Color Code     : {aqi_info['color']}")
+
+    print(
+        f"Recommendation : "
+        f"{aqi_info['recommendation']}"
+    )
+
+    print("=" * 60)
 
     save_to_csv(record)
 
