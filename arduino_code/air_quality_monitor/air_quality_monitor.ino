@@ -1,4 +1,11 @@
+#include <WiFi.h>
+#include <ThingSpeak.h>
 #include <DHTesp.h>
+
+const char* WIFI_NAME = "Wokwi-GUEST";
+const char* WIFI_PASSWORD = "";
+unsigned long CHANNEL_ID = 3*****9;
+const char* WRITE_API_KEY = "W************6";
 
 #define DHT_PIN 4
 #define MQ135_PIN 34
@@ -6,6 +13,8 @@
 #define BUZZER_PIN 18
 
 DHTesp dht;
+
+WiFiClient client;
 
 void setup() {
 
@@ -17,6 +26,16 @@ void setup() {
   pinMode(BUZZER_PIN, OUTPUT);
 
   Serial.println("Air Quality Monitoring Started");
+
+  WiFi.begin(WIFI_NAME, WIFI_PASSWORD);
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  Serial.println();
+  Serial.println("WiFi Connected");
+  ThingSpeak.begin(client);
+
 }
 
 void loop() {
@@ -25,6 +44,9 @@ void loop() {
 
   int airQuality = analogRead(MQ135_PIN);
 
+  int statusCode = 0;
+  int alertCode = 0;
+  
   String status;
   String alert;
 
@@ -35,12 +57,16 @@ void loop() {
 
     status = "GOOD";
     alert = "SAFE";
+    statusCode = 1;
+    alertCode = 1;
   }
 
   else if (airQuality <= 2000) {
 
     status = "MODERATE";
     alert = "MONITOR";
+    statusCode = 2;
+    alertCode = 2;
 
     digitalWrite(LED_PIN, HIGH);
   }
@@ -49,6 +75,8 @@ void loop() {
 
     status = "POOR";
     alert = "WARNING";
+    statusCode = 3;
+    alertCode = 3;
 
     digitalWrite(LED_PIN, HIGH);
 
@@ -59,6 +87,8 @@ void loop() {
 
     status = "HAZARDOUS";
     alert = "EMERGENCY";
+    statusCode = 4;
+    alertCode = 4;
 
     digitalWrite(LED_PIN, HIGH);
 
@@ -83,6 +113,25 @@ void loop() {
 
   Serial.print("Alert       : ");
   Serial.println(alert);
+
+  ThingSpeak.setField(1, airQuality);
+  ThingSpeak.setField(2, data.temperature);
+  ThingSpeak.setField(3, data.humidity);
+  ThingSpeak.setField(4, statusCode);
+  ThingSpeak.setField(5, alertCode);
+  int response = ThingSpeak.writeFields(
+    CHANNEL_ID,
+    WRITE_API_KEY
+  );
+  if(response == 200)
+  {
+    Serial.println("Data uploaded successfully");
+  }
+  else
+  {
+    Serial.print("Upload failed: ");
+    Serial.println(response);
+  }
 
   delay(3000);
 }

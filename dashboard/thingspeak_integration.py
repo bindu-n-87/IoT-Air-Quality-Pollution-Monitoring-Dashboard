@@ -1,13 +1,12 @@
 """
-Future ThingSpeak Integration
-
-This file is reserved for cloud dashboard integration.
+ThingSpeak cloud integration implemented
+through ESP32 hardware version.
 
 Fields:
 
-Field 1 -> AQI
-Field 2 -> Temperature
-Field 3 -> Humidity
-Field 4 -> Status
-Field 5 -> Alert
+1 - AQI
+2 - Temperature
+3 - Humidity
+4 - Status Code
+5 - Alert Code
 """
